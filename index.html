@@ -305,8 +305,8 @@
         </div>
       </div>
 
-      <!-- Giant Tactile Action Button -->
-      <div class="flex flex-col gap-1">
+      <!-- Giant Tactile Action Button (Shown only while playing) -->
+      <div id="play-action-bar" class="hidden flex flex-col gap-1">
         <button id="btn-slack" type="button"
           class="w-full py-4 rounded-2xl font-black text-base sm:text-lg transition-all comic-shadow cursor-pointer select-none touch-none border-2"
           style="background:#10b981; color:#ffffff; border-color:#047857;">
@@ -1129,8 +1129,10 @@
       }
 
       function updateSlackButtonUI() {
+        const actionBar = document.getElementById('play-action-bar');
         const btn = document.getElementById('btn-slack');
         if (game.phase !== 'playing') {
+          if (actionBar) actionBar.classList.add('hidden');
           btn.style.background = '#10b981';
           btn.style.borderColor = '#047857';
           btn.style.color = '#ffffff';
@@ -1138,6 +1140,7 @@
           btn.textContent = '📊 출근 대기 중... (위 버튼을 눌러 시작)';
           return;
         }
+        if (actionBar) actionBar.classList.remove('hidden');
         if (game.feverTime > 0) {
           btn.style.background = 'linear-gradient(90deg, #f59e0b, #ec4899)';
           btn.style.borderColor = '#be185d';
@@ -2498,6 +2501,7 @@
       updateHeaderUI();
       updatePresetUI();
       updateHudUI();
+      updateSlackButtonUI();
       renderShop();
       renderDex();
       renderRank();
