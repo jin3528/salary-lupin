@@ -1,0 +1,4 @@
+# Google AdMob app-ads.txt 템플릿
+# 본인 웹사이트 루트 도메인(https://yourdomain.com/app-ads.txt)에 업로드하고,
+# pub-0000000000000000 부분을 본인 AdMob 게시자 ID로 교체하세요.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

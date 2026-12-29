@@ -1,0 +1,20 @@
+{
+  "name": "전설의 월급루팡 — 부장님 레이더",
+  "short_name": "월급루팡",
+  "description": "부장님 눈을 피해 7단계 병맛 딴짓을 시전하는 B급 감성 한 손 킬링타임 아케이드",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#f59e0b",
+  "lang": "ko",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

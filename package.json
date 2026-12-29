@@ -1,0 +1,21 @@
+{
+  "name": "salary-lupin-boss-radar",
+  "version": "1.0.0",
+  "description": "전설의 월급루팡 — 부장님 레이더 (Google Play Store Capacitor Android App)",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync android",
+    "android:debug": "cd android && ./gradlew assembleDebug",
+    "android:aab": "cd android && ./gradlew bundleRelease",
+    "android:aab-debug": "cd android && ./gradlew bundleDebug"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^8.5.1",
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/core": "^8.7.2",
+    "@capgo/native-purchases": "^8.11.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.2"
+  }
+}
