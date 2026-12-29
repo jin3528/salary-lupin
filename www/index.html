@@ -515,12 +515,12 @@
           desc: '난이도 · 🟢 느긋한 감시 · 수익 x1.0',
           startSpeech: '음~ 오늘도 열심히들 하네',
           startIdx: 0, incomeMult: 1.0,
-          warnBase: 0.85, warnMin: 0.50, warnDecay: 0.30,
-          quickBase: 0.54, quickMin: 0.38, quickChanceBase: 0.10,
-          patrolBase: 2.35, patrolMin: 1.15, patrolDecay: 0.85, patrolRand: 0.90,
+          warnBase: 1.05, warnMin: 0.72, warnDecay: 0.28,
+          quickBase: 0.78, quickMin: 0.62, quickChanceBase: 0.08,
+          patrolBase: 2.60, patrolMin: 1.60, patrolDecay: 0.75, patrolRand: 0.90,
           bossSpeedMult: 1.0,
-          fakeStartSec: 12, fakeBaseChance: 0.15, fakeWarnBase: 0.54, fakeWarnMin: 0.36,
-          susMult: 1.0, mentalDrainMult: 0.9, feverGainMult: 1.0,
+          fakeStartSec: 15, fakeBaseChance: 0.12, fakeWarnBase: 0.78, fakeWarnMin: 0.62,
+          susMult: 1.0, mentalDrainMult: 0.85, feverGainMult: 1.0,
           phoneChance: 0.14, startBossLv: 1, livesPenalty: 0
         },
         2: {
@@ -528,26 +528,26 @@
           desc: '난이도 · 🟠 빠른 눈치·속임수 · 수익 x1.6',
           startSpeech: '오늘따라 사무실이 수상하군...',
           startIdx: 2, incomeMult: 1.6,
-          warnBase: 0.58, warnMin: 0.34, warnDecay: 0.24,
-          quickBase: 0.42, quickMin: 0.29, quickChanceBase: 0.26,
-          patrolBase: 1.55, patrolMin: 0.72, patrolDecay: 0.65, patrolRand: 0.60,
-          bossSpeedMult: 1.32,
-          fakeStartSec: 5, fakeBaseChance: 0.35, fakeWarnBase: 0.40, fakeWarnMin: 0.28,
-          susMult: 1.45, mentalDrainMult: 1.3, feverGainMult: 0.8,
-          phoneChance: 0.09, startBossLv: 2, livesPenalty: 0
+          warnBase: 0.84, warnMin: 0.58, warnDecay: 0.22,
+          quickBase: 0.66, quickMin: 0.52, quickChanceBase: 0.18,
+          patrolBase: 2.55, patrolMin: 1.65, patrolDecay: 0.65, patrolRand: 0.85,
+          bossSpeedMult: 1.25,
+          fakeStartSec: 8, fakeBaseChance: 0.25, fakeWarnBase: 0.66, fakeWarnMin: 0.52,
+          susMult: 1.18, mentalDrainMult: 1.15, feverGainMult: 0.85,
+          phoneChance: 0.10, startBossLv: 2, livesPenalty: 0
         },
         4: {
           name: '광기부장', badge: '🔴 광기부장',
-          desc: '난이도 · 🔴 초고속 감시·즉사급 · 수익 x2.5',
+          desc: '난이도 · 🔴 초긴장 감시·속임수 · 수익 x2.5',
           startSpeech: '누가 딴짓하나 두 눈 부릅뜬다!!',
           startIdx: 4, incomeMult: 2.5,
-          warnBase: 0.42, warnMin: 0.25, warnDecay: 0.17,
-          quickBase: 0.32, quickMin: 0.22, quickChanceBase: 0.45,
-          patrolBase: 0.98, patrolMin: 0.48, patrolDecay: 0.42, patrolRand: 0.38,
-          bossSpeedMult: 1.65,
-          fakeStartSec: 0, fakeBaseChance: 0.55, fakeWarnBase: 0.31, fakeWarnMin: 0.21,
-          susMult: 2.2, mentalDrainMult: 1.75, feverGainMult: 0.65,
-          phoneChance: 0.05, startBossLv: 3, livesPenalty: 1
+          warnBase: 0.70, warnMin: 0.54, warnDecay: 0.14,
+          quickBase: 0.58, quickMin: 0.48, quickChanceBase: 0.28,
+          patrolBase: 2.50, patrolMin: 1.75, patrolDecay: 0.55, patrolRand: 0.80,
+          bossSpeedMult: 1.50,
+          fakeStartSec: 4, fakeBaseChance: 0.36, fakeWarnBase: 0.58, fakeWarnMin: 0.48,
+          susMult: 1.35, mentalDrainMult: 1.40, feverGainMult: 0.75,
+          phoneChance: 0.07, startBossLv: 3, livesPenalty: 0
         }
       };
       function getDifficulty(preset) {
@@ -1350,7 +1350,7 @@
             }
           } else if (b.state === 'warn') {
             if (b.timer <= 0) {
-              b.state = 'scan'; b.duration = (0.95 + Math.random() * 0.85) * (diff.startBossLv >= 3 ? 1.15 : 1.0); b.timer = b.duration;
+              b.state = 'scan'; b.duration = 0.95 + Math.random() * 0.85; b.timer = b.duration;
               b.speech = isExposed() ? '🚨 야!! 지금 뭐하는 거야?!' : '흠... 열심히 하는군';
               SFX.scanStart();
             }
@@ -1359,7 +1359,7 @@
               const fakeChance = game.elapsed >= diff.fakeStartSec ? Math.min(0.78, diff.fakeBaseChance + (game.bossLevel - 1) * 0.07) : 0;
               if (!b.didFake && Math.random() < fakeChance) {
                 b.state = 'fake_pause'; b.didFake = true;
-                b.duration = Math.max(0.24, diff.fakeWarnBase - difficulty * 0.10) + up.warnExtraTime * 0.4;
+                b.duration = Math.max(0.35, diff.fakeWarnBase - difficulty * 0.10) + up.warnExtraTime * 0.4;
                 b.timer = b.duration;
                 b.speech = up.hasFakeRadar ? '⚠️ 속임수 뒤돌기 감지!!' : '...';
               } else {
