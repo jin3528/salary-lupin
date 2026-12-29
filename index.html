@@ -134,20 +134,20 @@
     <main id="tab-play" class="flex-1 flex flex-col gap-2 min-h-0">
       <!-- Live Run HUD -->
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-2 flex flex-col gap-1.5">
-        <div class="flex items-center justify-between text-sm gap-2">
-          <div class="flex items-center gap-1.5">
-            <span class="text-[var(--muted-foreground)] font-semibold">시말서</span>
-            <span id="hud-lives" class="tracking-tight text-base leading-none">📄📄📄</span>
+        <div class="flex items-center justify-between gap-1.5 flex-nowrap">
+          <div class="flex items-center gap-1 shrink-0 whitespace-nowrap">
+            <span class="text-xs text-[var(--muted-foreground)] font-semibold">시말서</span>
+            <span id="hud-lives" class="text-xs font-extrabold tabular-nums leading-none">📄 3/3</span>
           </div>
-          <div class="font-black text-base tabular-nums text-[var(--foreground)]" id="hud-score">₩0</div>
-          <div class="flex items-center gap-1">
-            <span id="hud-boss-lv" class="px-1.5 py-0.5 rounded-lg bg-rose-500/15 text-rose-500 font-extrabold text-xs">각성 Lv.1</span>
-            <span id="hud-combo" class="px-1.5 py-0.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] font-extrabold tabular-nums text-xs">x1.0</span>
+          <div class="font-black text-sm sm:text-base tabular-nums text-[var(--foreground)] whitespace-nowrap truncate min-w-0 text-center flex-1" id="hud-score">₩0</div>
+          <div class="flex items-center gap-1 shrink-0 whitespace-nowrap">
+            <span id="hud-boss-lv" class="px-1.5 py-0.5 rounded-lg bg-rose-500/15 text-rose-500 font-extrabold text-[11px] sm:text-xs whitespace-nowrap">각성 Lv.1</span>
+            <span id="hud-combo" class="px-1.5 py-0.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] font-extrabold tabular-nums text-[11px] sm:text-xs whitespace-nowrap">x1.0</span>
           </div>
         </div>
         <div class="grid grid-cols-3 gap-2">
           <div>
-            <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5">
+            <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5 whitespace-nowrap">
               <span>🚨 의심</span>
               <span id="hud-suspicion-pct" class="tabular-nums font-bold">0%</span>
             </div>
@@ -156,7 +156,7 @@
             </div>
           </div>
           <div>
-            <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5">
+            <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5 whitespace-nowrap">
               <span>🧠 멘탈</span>
               <span id="hud-mental-pct" class="tabular-nums font-bold">100%</span>
             </div>
@@ -165,7 +165,7 @@
             </div>
           </div>
           <div>
-            <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5">
+            <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5 whitespace-nowrap">
               <span>🔥 무적</span>
               <span id="hud-fever-pct" class="tabular-nums font-bold">0%</span>
             </div>
@@ -2040,7 +2040,9 @@
         document.getElementById('hud-score').textContent = formatWon(game.score);
         document.getElementById('hud-combo').textContent = `x${game.combo.toFixed(1)}`;
         document.getElementById('hud-boss-lv').textContent = `각성 Lv.${game.bossLevel}`;
-        document.getElementById('hud-lives').textContent = '📄'.repeat(Math.max(0, game.lives)) + '✖️'.repeat(Math.max(0, game.maxLives - game.lives));
+        const livesEl = document.getElementById('hud-lives');
+        livesEl.textContent = `📄 ${Math.max(0, game.lives)}/${game.maxLives}`;
+        livesEl.classList.toggle('text-rose-500', game.lives <= 1);
 
         const sus = Math.min(100, Math.round(game.suspicion));
         document.getElementById('hud-suspicion-pct').textContent = `${sus}%`;
