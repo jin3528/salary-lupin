@@ -28,7 +28,7 @@
         <!-- Google AdMob App ID (출시 전 본인 AdMob 콘솔 App ID로 교체하세요!) -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-3018209615828840~5937306937" />
 
         <provider
             android:name="androidx.core.content.FileProvider"

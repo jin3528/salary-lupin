@@ -2,7 +2,7 @@
  * 전설의 월급루팡 — 광고(AdMob) & 인앱결제(Google Play Billing) 통합 설정
  *
  * [출시 전 교체 필수 항목]
- * 1. isTesting: true -> false 로 변경
+ * 1. isTesting: false -> false 로 변경
  * 2. admob.android.* 의 Google 공식 테스트 ID를 본인 AdMob 콘솔 ID로 교체
  * 3. android/app/src/main/AndroidManifest.xml 의 com.google.android.gms.ads.APPLICATION_ID 도 본인 앱 ID로 교체
  * 4. Google Play Console > 수익 창출 > 인앱 상품 / 정기 결제에 아래 sku ID를 동일하게 등록
@@ -13,10 +13,10 @@ window.LUPIN_MONETIZATION_CONFIG = {
   admob: {
     android: {
       // Google 공식 테스트 광고 단위 ID (개발/테스트 중에는 반드시 테스트 ID 유지!)
-      appId: 'ca-app-pub-3940256099942544~3347511713',
-      bannerId: 'ca-app-pub-3940256099942544/6300978111',
-      interstitialId: 'ca-app-pub-3940256099942544/1033173712',
-      rewardedId: 'ca-app-pub-3940256099942544/5224354917'
+      appId: 'ca-app-pub-3018209615828840~5937306937',
+      bannerId: 'ca-app-pub-3018209615828840/3648065840',
+      interstitialId: 'ca-app-pub-3018209615828840/4578004138',
+      rewardedId: 'ca-app-pub-3018209615828840/7531470537'
     },
     // UX 보호 정책: 초반 2판은 전면광고 금지, 이후 3판마다 1회
     interstitialWarmupRuns: 2,
