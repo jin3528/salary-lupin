@@ -68,42 +68,42 @@
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] min-h-screen antialiased">
-  <div id="app" class="max-w-md mx-auto min-h-screen flex flex-col px-3 py-2.5 gap-2">
+  <div id="app" class="max-w-md mx-auto min-h-screen flex flex-col px-3.5 py-3 gap-2.5" style="min-height: 100dvh;">
     <!-- Top Header -->
-    <header class="flex items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3 py-2">
-      <div class="flex items-center gap-2 min-w-0">
-        <span class="text-2xl leading-none">🕶️</span>
+    <header class="flex items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-2.5">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <span class="text-3xl leading-none">🕶️</span>
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
-            <h1 class="text-sm sm:text-base font-black tracking-tight leading-tight truncate">전설의 월급루팡</h1>
+            <h1 class="text-base sm:text-lg font-black tracking-tight leading-tight truncate">전설의 월급루팡</h1>
             <span id="header-vip-badge" class="hidden px-1.5 py-0.5 rounded-md bg-amber-400 text-slate-950 font-black text-xs leading-none">👑VIP</span>
           </div>
           <p class="text-xs text-[var(--muted-foreground)] truncate" id="header-rank-text">인턴 · 전국 #9위</p>
         </div>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
-        <div class="bg-[var(--secondary)] text-[var(--secondary-foreground)] rounded-xl px-2.5 py-1 text-right">
-          <div class="text-xs font-extrabold tabular-nums" id="header-bank">₩0</div>
+        <div class="bg-[var(--secondary)] text-[var(--secondary-foreground)] rounded-xl px-3 py-1.5 text-right">
+          <div class="text-sm font-extrabold tabular-nums" id="header-bank">₩0</div>
         </div>
         <button id="btn-sound" type="button" title="사운드 켜기/끄기"
-          class="w-9 h-9 rounded-xl bg-[var(--secondary)] hover:opacity-85 flex items-center justify-center text-base border border-[var(--border)] cursor-pointer transition">
+          class="w-10 h-10 rounded-xl bg-[var(--secondary)] hover:opacity-85 flex items-center justify-center text-lg border border-[var(--border)] cursor-pointer transition">
           🔊
         </button>
       </div>
     </header>
 
     <!-- Navigation Tabs -->
-    <nav class="grid grid-cols-4 gap-1.5 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-1" role="tablist">
-      <button data-tab="play" class="tab-btn py-1.5 rounded-xl text-xs font-bold transition cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">
+    <nav class="grid grid-cols-4 gap-1.5 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-1.5" role="tablist">
+      <button data-tab="play" class="tab-btn py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-[var(--primary)] text-[var(--primary-foreground)]">
         🎮 출근하기
       </button>
-      <button data-tab="shop" class="tab-btn py-1.5 rounded-xl text-xs font-bold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+      <button data-tab="shop" class="tab-btn py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
         🛒 상점/VIP
       </button>
-      <button data-tab="dex" class="tab-btn py-1.5 rounded-xl text-xs font-bold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+      <button data-tab="dex" class="tab-btn py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
         📖 도감/업적
       </button>
-      <button data-tab="rank" class="tab-btn py-1.5 rounded-xl text-xs font-bold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+      <button data-tab="rank" class="tab-btn py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
         🏆 전국순위
       </button>
     </nav>
@@ -131,27 +131,27 @@
     </div>
 
     <!-- TAB 1: PLAY -->
-    <main id="tab-play" class="flex-1 flex flex-col gap-2">
+    <main id="tab-play" class="flex-1 flex flex-col gap-2.5">
       <!-- Live Run HUD -->
-      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3 py-2 flex flex-col gap-1.5">
-        <div class="flex items-center justify-between text-xs gap-2">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-2.5 flex flex-col gap-2">
+        <div class="flex items-center justify-between text-sm gap-2">
           <div class="flex items-center gap-1.5">
             <span class="text-[var(--muted-foreground)] font-semibold">시말서</span>
-            <span id="hud-lives" class="tracking-tight text-sm leading-none">📄📄📄</span>
+            <span id="hud-lives" class="tracking-tight text-base leading-none">📄📄📄</span>
           </div>
-          <div class="font-black text-sm tabular-nums text-[var(--foreground)]" id="hud-score">₩0</div>
+          <div class="font-black text-base tabular-nums text-[var(--foreground)]" id="hud-score">₩0</div>
           <div class="flex items-center gap-1">
             <span id="hud-boss-lv" class="px-1.5 py-0.5 rounded-lg bg-rose-500/15 text-rose-500 font-extrabold text-xs">각성 Lv.1</span>
-            <span id="hud-combo" class="px-1.5 py-0.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] font-extrabold tabular-nums">x1.0</span>
+            <span id="hud-combo" class="px-1.5 py-0.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] font-extrabold tabular-nums text-xs">x1.0</span>
           </div>
         </div>
-        <div class="grid grid-cols-3 gap-1.5">
+        <div class="grid grid-cols-3 gap-2">
           <div>
             <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5">
               <span>🚨 의심</span>
               <span id="hud-suspicion-pct" class="tabular-nums font-bold">0%</span>
             </div>
-            <div class="h-2 rounded-full bg-[var(--secondary)] overflow-hidden">
+            <div class="h-2.5 rounded-full bg-[var(--secondary)] overflow-hidden">
               <div id="hud-suspicion-bar" class="h-full w-0 rounded-full transition-all duration-75" style="background:#ef4444;"></div>
             </div>
           </div>
@@ -160,16 +160,16 @@
               <span>🧠 멘탈</span>
               <span id="hud-mental-pct" class="tabular-nums font-bold">100%</span>
             </div>
-            <div class="h-2 rounded-full bg-[var(--secondary)] overflow-hidden">
+            <div class="h-2.5 rounded-full bg-[var(--secondary)] overflow-hidden">
               <div id="hud-mental-bar" class="h-full w-full rounded-full transition-all duration-75" style="background:#38bdf8;"></div>
             </div>
           </div>
           <div>
             <div class="flex justify-between text-xs text-[var(--muted-foreground)] mb-0.5">
-              <span>🔥 피버</span>
+              <span>🔥 무적</span>
               <span id="hud-fever-pct" class="tabular-nums font-bold">0%</span>
             </div>
-            <div class="h-2 rounded-full bg-[var(--secondary)] overflow-hidden">
+            <div class="h-2.5 rounded-full bg-[var(--secondary)] overflow-hidden">
               <div id="hud-fever-bar" class="h-full w-0 rounded-full transition-all duration-75" style="background:linear-gradient(90deg,#f59e0b,#ec4899);"></div>
             </div>
           </div>
@@ -177,52 +177,52 @@
       </div>
 
       <!-- 7-Step Risk/Reward Gear Strip -->
-      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3 py-1.5 flex flex-col gap-1">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-2 flex flex-col gap-1.5">
         <div class="flex items-center justify-between text-xs gap-1">
-          <span id="gear-title" class="font-black truncate">Lv.1 🎬 유튜브 쇼츠</span>
+          <span id="gear-title" class="text-sm font-black truncate">Lv.1 🎬 유튜브 쇼츠</span>
           <span id="gear-risk-info" class="text-xs font-bold text-[var(--muted-foreground)] tabular-nums shrink-0">어그로 x1.0 · 숨김 0.00초</span>
         </div>
         <div id="gear-strip" class="grid grid-cols-7 gap-1"></div>
       </div>
 
       <!-- Canvas Stage -->
-      <div class="relative bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden game-canvas-wrap shadow-sm">
-        <canvas id="gameCanvas" class="block w-full" style="aspect-ratio: 4 / 4.2;"></canvas>
+      <div id="canvas-stage" class="relative flex-1 flex flex-col min-h-[280px] bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden game-canvas-wrap shadow-sm">
+        <canvas id="gameCanvas" class="block w-full flex-1"></canvas>
 
         <!-- Start Overlay -->
-        <div id="overlay-start" class="absolute inset-0 flex flex-col items-center justify-center p-4 text-center overflow-y-auto" style="background:rgba(15,23,42,0.86); backdrop-filter:blur(4px);">
-          <div class="bg-amber-400 text-slate-950 font-black text-xs px-3 py-1 rounded-full mb-2 tracking-wide">
+        <div id="overlay-start" class="absolute inset-0 flex flex-col items-center justify-evenly p-5 text-center overflow-y-auto" style="background:rgba(15,23,42,0.86); backdrop-filter:blur(4px);">
+          <div class="bg-amber-400 text-slate-950 font-black text-xs sm:text-sm px-3.5 py-1.5 rounded-full tracking-wide">
             ⚡ PLAY STORE EDITION · B급 월급루팡 ⚡
           </div>
-          <h2 class="text-2xl font-black text-white tracking-tight leading-snug mb-1.5">
+          <h2 class="text-3xl font-black text-white tracking-tight leading-snug">
             부장님 <span class="text-emerald-300">뒷통수</span>만 노려라!<br/><span class="text-amber-300">탐욕 기어 7단계</span>
           </h2>
-          <p class="text-xs text-slate-200 max-w-xs leading-relaxed mb-3">
+          <p class="text-sm text-slate-200 max-w-xs leading-relaxed">
             • <b class="text-amber-300">오래 누를수록 1→7단계 진화!</b> 수익↑ 어그로↑ 숨김딜레이↑<br/>
             • 엑셀만 보고 존버하면 <b class="text-sky-300">🧠멘탈 방전(현타 기절)</b>!<br/>
             • <b class="text-rose-300">빨간 넥타이(정면)</b>가 보이기 전에 위장하세요!
           </p>
 
-          <div class="w-full max-w-xs mb-3">
-            <div class="text-xs font-bold text-slate-300 mb-1.5">출근 시작 기어 선택</div>
-            <div class="grid grid-cols-3 gap-1.5">
-              <button type="button" data-preset="0" class="preset-btn py-2 px-1.5 rounded-xl border-2 border-amber-400 bg-amber-400/20 text-white text-xs font-black cursor-pointer">
-                🟢 Lv.1<br/><span class="font-semibold text-slate-200">안전 시작</span>
+          <div class="w-full max-w-xs">
+            <div class="text-sm font-bold text-slate-200 mb-2">출근 시작 기어 선택</div>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" data-preset="0" class="preset-btn py-3 px-2 rounded-2xl border-2 border-amber-400 bg-amber-400/20 text-white text-sm font-black cursor-pointer">
+                🟢 Lv.1<br/><span class="text-xs font-semibold text-slate-200">안전 시작</span>
               </button>
-              <button type="button" data-preset="2" class="preset-btn py-2 px-1.5 rounded-xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs font-bold cursor-pointer">
-                🟠 Lv.3<br/><span class="font-semibold text-slate-300">코인 시작</span>
+              <button type="button" data-preset="2" class="preset-btn py-3 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-sm font-bold cursor-pointer">
+                🟠 Lv.3<br/><span class="text-xs font-semibold text-slate-300">코인 시작</span>
               </button>
-              <button type="button" data-preset="4" class="preset-btn py-2 px-1.5 rounded-xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs font-bold cursor-pointer">
-                🔴 Lv.5<br/><span class="font-semibold text-slate-300">야수 시작</span>
+              <button type="button" data-preset="4" class="preset-btn py-3 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-sm font-bold cursor-pointer">
+                🔴 Lv.5<br/><span class="text-xs font-semibold text-slate-300">야수 시작</span>
               </button>
             </div>
           </div>
 
           <button id="btn-start" type="button"
-            class="w-full max-w-xs py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-base comic-shadow comic-shadow-active animate-pop cursor-pointer transition">
+            class="w-full max-w-xs py-4 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-lg comic-shadow comic-shadow-active animate-pop cursor-pointer transition">
             🏢 출근 도장 찍기 (PLAY)
           </button>
-          <p class="text-xs text-slate-400 mt-2">PC: 스페이스바 홀드 (←/→ 변속) · 모바일: 한 손 홀드</p>
+          <p class="text-xs sm:text-sm text-slate-300">PC: 스페이스바 홀드 (←/→ 변속) · 모바일: 한 손 홀드</p>
         </div>
 
         <!-- Revive Prompt Overlay (Rewarded Ad #1: High Conversion!) -->
@@ -530,7 +530,7 @@
       const ACHIEVEMENTS = [
         { id: 'first_run', icon: '🏢', name: '첫 월급루팡의 맛', desc: '첫 출근 플레이 완료', reward: 30000 },
         { id: 'just_3', icon: '⚡', name: '0.2초의 사나이', desc: '한 판에 칼위장 3회 성공', reward: 90000 },
-        { id: 'fever_1', icon: '🔥', name: '칼퇴 본능 각성', desc: '피버 타임 최초 발동', reward: 70000 },
+        { id: 'fever_1', icon: '🔥', name: '칼퇴 본능 각성', desc: '무적 타임 최초 발동', reward: 70000 },
         { id: 'tier_4', icon: '🥕', name: '위험한 줄타기', desc: '탐욕 기어 Lv.4 이상 도달', reward: 60000 },
         { id: 'million', icon: '💰', name: '백만장자 루팡', desc: '한 판에 ₩1,000,000 루팡 달성', reward: 220000 },
         { id: 'combo_3', icon: '🎯', name: '눈치 백단 프로', desc: '콤보 배율 x3.0 달성', reward: 110000 },
@@ -1138,15 +1138,19 @@
           btn.style.color = '#ffffff';
           btn.classList.remove('animate-shake');
           btn.textContent = '📊 출근 대기 중... (위 버튼을 눌러 시작)';
+          requestAnimationFrame(resizeCanvas);
           return;
         }
-        if (actionBar) actionBar.classList.remove('hidden');
+        if (actionBar) {
+          actionBar.classList.remove('hidden');
+          requestAnimationFrame(resizeCanvas);
+        }
         if (game.feverTime > 0) {
           btn.style.background = 'linear-gradient(90deg, #f59e0b, #ec4899)';
           btn.style.borderColor = '#be185d';
           btn.style.color = '#ffffff';
           btn.classList.add('animate-shake');
-          btn.textContent = game.holding ? `🔥 무적 칼퇴 피버! (${game.feverTime.toFixed(1)}초) 💸` : `🔥 지금 무적! 꾹 눌러서 폭풍 루팡!!`;
+          btn.textContent = game.holding ? `🔥 칼퇴 무적 타임! (${game.feverTime.toFixed(1)}초) 💸` : `🔥 지금 무적! 꾹 눌러서 폭풍 루팡!!`;
           return;
         }
         btn.classList.remove('animate-shake');
@@ -1259,7 +1263,7 @@
           game.boss.speech = '🎧 크~ 이 비트 죽이네~';
           SFX.fever();
           unlockAchievement('fever_1');
-          spawnPopup(W * 0.5, H * 0.34, '🔥 칼퇴 10분 전 무적 피버!! 🔥', '#f472b6', 19);
+          spawnPopup(W * 0.5, H * 0.34, '🔥 칼퇴 10분 전 무적 타임!! 🔥', '#f472b6', 19);
           spawnParticles(W * 0.5, H * 0.4, 28, ['#f472b6', '#fbbf24', '#34d399', '#60a5fa'], 200);
           updateSlackButtonUI();
         }
@@ -1940,7 +1944,7 @@
           ACTIVITIES.forEach((a, idx) => {
             const cell = document.createElement('button');
             cell.type = 'button';
-            cell.className = 'py-1 rounded-lg text-xs font-black text-center border transition cursor-pointer';
+            cell.className = 'py-1.5 rounded-xl text-sm font-black text-center border transition cursor-pointer';
             cell.textContent = a.icon;
             cell.addEventListener('click', () => { if (game.phase === 'playing') manualShiftGear(idx - game.activityIdx); });
             strip.appendChild(cell);
@@ -2497,6 +2501,10 @@
       }
 
       Mon.init(isAdFree());
+      if (window.ResizeObserver) {
+        const stageEl = document.getElementById('canvas-stage');
+        if (stageEl) new ResizeObserver(() => resizeCanvas()).observe(stageEl);
+      }
       resizeCanvas();
       updateHeaderUI();
       updatePresetUI();
