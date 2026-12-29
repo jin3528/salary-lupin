@@ -8,11 +8,11 @@
  * 4. Google Play Console > 수익 창출 > 인앱 상품 / 정기 결제에 아래 sku ID를 동일하게 등록
  */
 window.LUPIN_MONETIZATION_CONFIG = {
-  isTesting: true, // 출시 빌드 시 false로 변경!
+  isTesting: false, // 프로덕션 광고 모드
 
   admob: {
     android: {
-      // Google 공식 테스트 광고 단위 ID (개발/테스트 중에는 반드시 테스트 ID 유지!)
+      // AdMob 프로덕션 광고 단위 ID
       appId: 'ca-app-pub-3018209615828840~5937306937',
       bannerId: 'ca-app-pub-3018209615828840/3648065840',
       interstitialId: 'ca-app-pub-3018209615828840/4578004138',
