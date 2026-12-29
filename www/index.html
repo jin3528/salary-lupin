@@ -180,7 +180,7 @@
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-1.5 flex flex-col gap-1">
         <div class="flex items-center justify-between text-xs gap-1">
           <span id="gear-title" class="text-sm font-black truncate">Lv.1 🎬 유튜브 쇼츠</span>
-          <span id="gear-risk-info" class="text-xs font-bold text-[var(--muted-foreground)] tabular-nums shrink-0">어그로 x1.0 · 숨김 0.00초</span>
+          <span id="gear-risk-info" class="text-xs font-bold text-[var(--muted-foreground)] tabular-nums shrink-0">들킬위험 x1.0 · 숨김시간 0.00초</span>
         </div>
         <div id="gear-strip" class="grid grid-cols-7 gap-1"></div>
       </div>
@@ -195,25 +195,25 @@
             ⚡ PLAY STORE EDITION · 월급루팡 ⚡
           </div>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight leading-snug">
-            부장님 <span class="text-emerald-300">뒷통수</span>만 노려라!<br/><span class="text-amber-300">탐욕 기어 7단계</span>
+            부장님 <span class="text-emerald-300">뒷통수</span>만 노려라!<br/><span class="text-amber-300">딴짓 7단계</span>
           </h2>
           <div class="text-xs text-slate-200 w-full max-w-xs leading-relaxed flex flex-col gap-0.5">
-            <div class="whitespace-nowrap">• <b class="text-amber-300">오래 누를수록 1→7단계!</b> 수익·어그로·딜레이↑</div>
+            <div class="whitespace-nowrap">• <b class="text-amber-300">오래 누를수록 1→7단계!</b> 수익·위험·숨김시간↑</div>
             <div>• 엑셀만 보고 존버하면 <b class="text-sky-300">🧠멘탈 방전(현타 기절)</b>!</div>
-            <div>• <b class="text-rose-300">빨간 넥타이(정면)</b>가 보이기 전에 위장하세요!</div>
+            <div>• <b class="text-rose-300">부장님이 돌아보기 전에</b> 일하는 척 하세요!</div>
           </div>
 
           <div class="w-full max-w-xs mt-1.5">
-            <div class="text-xs sm:text-sm font-bold text-slate-200 mb-2">출근 시작 기어 선택</div>
+            <div id="preset-desc" class="text-xs sm:text-sm font-bold text-slate-200 mb-2">난이도 · 🟢 느긋한 감시 · 수익 x1.0</div>
             <div class="grid grid-cols-3 gap-2">
               <button type="button" data-preset="0" class="preset-btn py-2.5 px-2 rounded-2xl border-2 border-amber-400 bg-amber-400/20 text-white text-xs sm:text-sm font-black cursor-pointer">
-                🟢 Lv.1<br/><span class="text-xs font-semibold text-slate-200">안전 시작</span>
+                🟢 온순부장<br/><span class="text-xs font-semibold text-slate-200">쉬움 · x1.0</span>
               </button>
               <button type="button" data-preset="2" class="preset-btn py-2.5 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-bold cursor-pointer">
-                🟠 Lv.3<br/><span class="text-xs font-semibold text-slate-300">코인 시작</span>
+                🟠 예민부장<br/><span class="text-xs font-semibold text-slate-300">보통 · x1.6</span>
               </button>
               <button type="button" data-preset="4" class="preset-btn py-2.5 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-bold cursor-pointer">
-                🔴 Lv.5<br/><span class="text-xs font-semibold text-slate-300">야수 시작</span>
+                🔴 광기부장<br/><span class="text-xs font-semibold text-slate-300">극한 · x2.5</span>
               </button>
             </div>
           </div>
@@ -222,7 +222,7 @@
             class="w-full max-w-xs mt-2.5 py-3.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-base sm:text-lg comic-shadow comic-shadow-active animate-pop cursor-pointer transition">
             🏢 출근 도장 찍기 (PLAY)
           </button>
-          <p class="text-xs text-slate-300 mt-1.5">PC: 스페이스바 홀드 (←/→ 변속) · 모바일: 한 손 홀드</p>
+          <p class="text-xs text-slate-300 mt-1.5">PC: 스페이스바 홀드 (←/→ 단계 변경) · 모바일: 한 손 홀드</p>
         </div>
 
         <!-- Revive Prompt Overlay (Rewarded Ad #1: High Conversion!) -->
@@ -272,7 +272,7 @@
                 <div id="go-best" class="text-sm font-black text-emerald-700 tabular-nums">₩0</div>
               </div>
               <div class="bg-slate-100 rounded-xl p-2">
-                <div class="text-slate-500 font-semibold">칼위장 / 최고기어</div>
+                <div class="text-slate-500 font-semibold">아슬세이프 / 최고단계</div>
                 <div id="go-stats" class="text-xs font-extrabold text-slate-900 tabular-nums">0회 · Lv.1</div>
               </div>
               <div class="bg-slate-100 rounded-xl p-2">
@@ -313,7 +313,7 @@
           📊 엑셀 작업 중... (꾹 눌러서 딴짓!)
         </button>
         <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] px-1">
-          <span id="activity-label" class="font-semibold truncate">팁: 오래 누르면 7단계 폭주 · 칼위장 시 기어 +1!</span>
+          <span id="activity-label" class="font-semibold truncate">팁: 오래 누르면 7단계 폭주 · 아슬세이프 시 단계 +1!</span>
           <span id="time-label" class="tabular-nums font-mono shrink-0">09:00 출근</span>
         </div>
       </div>
@@ -384,8 +384,8 @@
     <!-- TAB 3: DEX & ACHIEVEMENTS -->
     <section id="tab-dex" class="hidden flex-1 flex flex-col gap-2.5">
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5">
-        <h2 class="text-sm font-black mb-1">📖 탐욕 기어 7단계 도감 (리스크 &amp; 리턴)</h2>
-        <p class="text-xs text-[var(--muted-foreground)] mb-2.5">연속 딴짓이나 칼위장으로 기어가 상승합니다. 고단계일수록 어그로와 숨김 딜레이가 커집니다!</p>
+        <h2 class="text-sm font-black mb-1">📖 딴짓 7단계 도감 (위험 &amp; 수익)</h2>
+        <p class="text-xs text-[var(--muted-foreground)] mb-2.5">연속 딴짓이나 아슬세이프로 단계가 올라갑니다. 고단계일수록 들킬위험과 숨김시간이 커집니다!</p>
         <div id="dex-list" class="grid grid-cols-1 gap-1.5"></div>
       </div>
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5">
@@ -404,7 +404,7 @@
           <h2 class="text-sm font-black">🏆 전국 월급루팡 명예의 전당</h2>
           <span class="text-xs font-bold text-emerald-500">실시간 기준</span>
         </div>
-        <p class="text-xs text-[var(--muted-foreground)] mb-2.5">한 판 최고 루팡액 기준! Lv.5~7 야수 플레이로 1위에 도전하세요.</p>
+        <p class="text-xs text-[var(--muted-foreground)] mb-2.5">한 판 최고 루팡액 기준! 🔴 광기부장 난이도로 1위에 도전하세요.</p>
         <div class="flex gap-1.5 mb-2">
           <input id="nickname-input" type="text" maxlength="10" placeholder="내 사원증 닉네임 (예: 판교김대리)"
             class="flex-1 min-w-0 px-3 py-1.5 rounded-xl bg-[var(--secondary)] text-[var(--foreground)] border border-[var(--border)] text-xs font-bold outline-none" />
@@ -509,11 +509,56 @@
         }
       ];
 
+      const DIFFICULTY_PROFILES = {
+        0: {
+          name: '온순부장', badge: '🟢 온순부장',
+          desc: '난이도 · 🟢 느긋한 감시 · 수익 x1.0',
+          startSpeech: '음~ 오늘도 열심히들 하네',
+          startIdx: 0, incomeMult: 1.0,
+          warnBase: 0.85, warnMin: 0.50, warnDecay: 0.30,
+          quickBase: 0.54, quickMin: 0.38, quickChanceBase: 0.10,
+          patrolBase: 2.35, patrolMin: 1.15, patrolDecay: 0.85, patrolRand: 0.90,
+          bossSpeedMult: 1.0,
+          fakeStartSec: 12, fakeBaseChance: 0.15, fakeWarnBase: 0.54, fakeWarnMin: 0.36,
+          susMult: 1.0, mentalDrainMult: 0.9, feverGainMult: 1.0,
+          phoneChance: 0.14, startBossLv: 1, livesPenalty: 0
+        },
+        2: {
+          name: '예민부장', badge: '🟠 예민부장',
+          desc: '난이도 · 🟠 빠른 눈치·속임수 · 수익 x1.6',
+          startSpeech: '오늘따라 사무실이 수상하군...',
+          startIdx: 2, incomeMult: 1.6,
+          warnBase: 0.58, warnMin: 0.34, warnDecay: 0.24,
+          quickBase: 0.42, quickMin: 0.29, quickChanceBase: 0.26,
+          patrolBase: 1.55, patrolMin: 0.72, patrolDecay: 0.65, patrolRand: 0.60,
+          bossSpeedMult: 1.32,
+          fakeStartSec: 5, fakeBaseChance: 0.35, fakeWarnBase: 0.40, fakeWarnMin: 0.28,
+          susMult: 1.45, mentalDrainMult: 1.3, feverGainMult: 0.8,
+          phoneChance: 0.09, startBossLv: 2, livesPenalty: 0
+        },
+        4: {
+          name: '광기부장', badge: '🔴 광기부장',
+          desc: '난이도 · 🔴 초고속 감시·즉사급 · 수익 x2.5',
+          startSpeech: '누가 딴짓하나 두 눈 부릅뜬다!!',
+          startIdx: 4, incomeMult: 2.5,
+          warnBase: 0.42, warnMin: 0.25, warnDecay: 0.17,
+          quickBase: 0.32, quickMin: 0.22, quickChanceBase: 0.45,
+          patrolBase: 0.98, patrolMin: 0.48, patrolDecay: 0.42, patrolRand: 0.38,
+          bossSpeedMult: 1.65,
+          fakeStartSec: 0, fakeBaseChance: 0.55, fakeWarnBase: 0.31, fakeWarnMin: 0.21,
+          susMult: 2.2, mentalDrainMult: 1.75, feverGainMult: 0.65,
+          phoneChance: 0.05, startBossLv: 3, livesPenalty: 1
+        }
+      };
+      function getDifficulty(preset) {
+        return DIFFICULTY_PROFILES[preset] || DIFFICULTY_PROFILES[0];
+      }
+
       const ACTIVITIES = [
         { id: 0, lv: 1, name: '유튜브 쇼츠 몰래보기', icon: '🎬', rate: 10000, aggro: 1.00, hideDelay: 0.00, susMult: 1.00, mentalGain: 26, color: '#10b981', bg: '#d1fae5', desc: '초저위험! 손 떼자마자 0초 즉시 위장 가능' },
-        { id: 1, lv: 2, name: '책상 밑 컵라면 흡입', icon: '🍜', rate: 20000, aggro: 1.25, hideDelay: 0.07, susMult: 1.18, mentalGain: 32, color: '#f97316', bg: '#ffedd5', desc: '라면 냄새 어그로! 젓가락 숨기는 0.07초 딜레이' },
+        { id: 1, lv: 2, name: '책상 밑 컵라면 흡입', icon: '🍜', rate: 20000, aggro: 1.25, hideDelay: 0.07, susMult: 1.18, mentalGain: 32, color: '#f97316', bg: '#ffedd5', desc: '라면 냄새 주의! 젓가락 숨김시간 0.07초' },
         { id: 2, lv: 3, name: '떡락 코인 영끌 물타기', icon: '📈', rate: 36000, aggro: 1.50, hideDelay: 0.12, susMult: 1.38, mentalGain: 38, color: '#2563eb', bg: '#dbeafe', desc: '차트 창 닫기 0.12초! 중위험 중수익 구간' },
-        { id: 3, lv: 4, name: '당근마켓 쿨거 네고', icon: '🥕', rate: 58000, aggro: 1.80, hideDelay: 0.17, susMult: 1.60, mentalGain: 44, color: '#ea580c', bg: '#ffedd5', desc: '알림음 어그로 폭발! 빠른 예측 위장 필수' },
+        { id: 3, lv: 4, name: '당근마켓 쿨거 네고', icon: '🥕', rate: 58000, aggro: 1.80, hideDelay: 0.17, susMult: 1.60, mentalGain: 44, color: '#ea580c', bg: '#ffedd5', desc: '알림음 들킬위험 폭발! 빠른 일하는 척 필수' },
         { id: 4, lv: 5, name: '눈깔 스티커 기절낮잠', icon: '😴', rate: 90000, aggro: 2.15, hideDelay: 0.22, susMult: 1.85, mentalGain: 52, color: '#7c3aed', bg: '#ede9fe', desc: '고위험! 스티커 떼고 정신 차리는 데 0.22초 소요' },
         { id: 5, lv: 6, name: '제주 특가항공 광클', icon: '✈️', rate: 140000, aggro: 2.55, hideDelay: 0.27, susMult: 2.15, mentalGain: 60, color: '#0891b2', bg: '#cffafe', desc: '초고위험! 광클 소리에 보스가 즉각 반응' },
         { id: 6, lv: 7, name: '황금 사직서 금박인쇄', icon: '👑', rate: 220000, aggro: 3.00, hideDelay: 0.32, susMult: 2.50, mentalGain: 75, color: '#ca8a04', bg: '#fef9c3', desc: '극한 하이리스크! 걸리면 0.3초 컷, 수익은 22배!' }
@@ -521,21 +566,21 @@
 
       const SHOP_ITEMS = [
         { id: 'coffee', icon: '☕', name: '트리플 샷 아아', desc: '초당 수익 +22% & 멘탈 방전 속도 완화', baseCost: 70000, scale: 1.9, maxLv: 5 },
-        { id: 'keyboard', icon: '⌨️', name: '매크로 Alt+Tab 키보드', desc: '고단계 숨김 딜레이 -13%/Lv & 칼위장 보너스 업', baseCost: 90000, scale: 1.95, maxLv: 5 },
+        { id: 'keyboard', icon: '⌨️', name: '매크로 Alt+Tab 키보드', desc: '고단계 숨김시간 -13%/Lv & 아슬세이프 보너스 업', baseCost: 90000, scale: 1.95, maxLv: 5 },
         { id: 'stickers', icon: '🕶️', name: '고화질 눈깔 스티커', desc: '들켰을 때 의심 상승 속도 -11%/Lv', baseCost: 100000, scale: 1.95, maxLv: 5 },
-        { id: 'radar', icon: '📡', name: '구두 소리 도청기', desc: '보스 낌새 예고 미세 증가 & 페이크 턴 경고', baseCost: 120000, scale: 2.05, maxLv: 5 },
+        { id: 'radar', icon: '📡', name: '구두 소리 도청기', desc: '부장님 예고시간 증가 & 속임수 뒤돌기 경고', baseCost: 120000, scale: 2.05, maxLv: 5 },
         { id: 'shield', icon: '💼', name: '시말서 방탄 서류철', desc: '시작 시말서 여유 +1장 (최대 5장)', baseCost: 220000, scale: 2.5, maxLv: 2 }
       ];
 
       const ACHIEVEMENTS = [
         { id: 'first_run', icon: '🏢', name: '첫 월급루팡의 맛', desc: '첫 출근 플레이 완료', reward: 30000 },
-        { id: 'just_3', icon: '⚡', name: '0.2초의 사나이', desc: '한 판에 칼위장 3회 성공', reward: 90000 },
+        { id: 'just_3', icon: '⚡', name: '0.2초의 사나이', desc: '한 판에 아슬세이프 3회 성공', reward: 90000 },
         { id: 'fever_1', icon: '🔥', name: '칼퇴 본능 각성', desc: '무적 타임 최초 발동', reward: 70000 },
-        { id: 'tier_4', icon: '🥕', name: '위험한 줄타기', desc: '탐욕 기어 Lv.4 이상 도달', reward: 60000 },
+        { id: 'tier_4', icon: '🥕', name: '위험한 줄타기', desc: '딴짓 Lv.4 이상 도달', reward: 60000 },
         { id: 'million', icon: '💰', name: '백만장자 루팡', desc: '한 판에 ₩1,000,000 루팡 달성', reward: 220000 },
         { id: 'combo_3', icon: '🎯', name: '눈치 백단 프로', desc: '콤보 배율 x3.0 달성', reward: 110000 },
-        { id: 'beast_survive', icon: '😈', name: '야수의 심장', desc: 'Lv.5 야수 시작으로 25초 이상 생존', reward: 180000 },
-        { id: 'king', icon: '👑', name: '황금 사직서 소환', desc: '최종 Lv.7 탐욕 기어 도달', reward: 500000 }
+        { id: 'beast_survive', icon: '😈', name: '광기부장 생존자', desc: '광기부장 난이도로 25초 이상 생존', reward: 180000 },
+        { id: 'king', icon: '👑', name: '황금 사직서 소환', desc: '최종 Lv.7 황금 사직서 도달', reward: 500000 }
       ];
 
       const NPC_RANKERS = [
@@ -904,7 +949,9 @@
         ensureAudio();
         Mon.init(isAdFree());
         const up = getUpgrades();
-        const startIdx = saveData.startPreset || 0;
+        const diff = getDifficulty(saveData.startPreset || 0);
+        const startIdx = diff.startIdx;
+        const startLives = Math.max(2, up.startLives - diff.livesPenalty);
         game.phase = 'playing';
         game.holding = false;
         game.hidingTimer = 0;
@@ -914,20 +961,20 @@
         game.maxCombo = 1.0;
         game.justDodges = 0;
         game.maxGearReached = startIdx;
-        game.startPresetUsed = startIdx;
+        game.startPresetUsed = saveData.startPreset || 0;
         game.revivedThisRun = false;
         game.doubledThisRun = false;
         game.watchedRewardAdThisRun = false;
         game.elapsed = 0;
-        game.lives = up.startLives;
-        game.maxLives = up.startLives;
+        game.lives = startLives;
+        game.maxLives = startLives;
         game.suspicion = 0;
         game.mental = 100;
         game.fever = 0;
         game.feverTime = 0;
         game.activityIdx = startIdx;
         game.gearProgress = 0;
-        game.bossLevel = 1;
+        game.bossLevel = diff.startBossLv;
         game.lastDeathType = 'caught';
         game.hitStop = 0;
         game.shake = 0;
@@ -939,9 +986,10 @@
         game.posterIdx = Math.floor(Math.random() * POSTERS.length);
         recordGearUnlock(startIdx);
 
+        const initPatrol = +(diff.patrolBase * 0.85).toFixed(2);
         game.boss = {
-          state: 'patrol', timer: 2.0, duration: 2.0, x: 0.35, dir: 1,
-          speech: '음~ 오늘도 열심히들 하네', didFake: false, justDodgedThisCycle: false
+          state: 'patrol', timer: initPatrol, duration: initPatrol, x: 0.35, dir: 1,
+          speech: diff.startSpeech, didFake: false, justDodgedThisCycle: false
         };
 
         document.getElementById('overlay-start').classList.add('hidden');
@@ -1096,7 +1144,7 @@
             game.hitStop = 0.085;
             game.shake = 8;
             SFX.justDodge();
-            spawnPopup(W * 0.5, H * 0.45, `⚡칼위장! 기어 Lv.${act.lv} +${formatWon(bonus)}`, '#34d399', 18);
+            spawnPopup(W * 0.5, H * 0.45, `⚡아슬세이프! Lv.${act.lv} +${formatWon(bonus)}`, '#34d399', 18);
             spawnParticles(W * 0.5, H * 0.52, 18, ['#34d399', '#fbbf24', '#ffffff'], 170);
             if (game.justDodges >= 3) unlockAchievement('just_3');
             if (game.combo >= 3.0) unlockAchievement('combo_3');
@@ -1123,7 +1171,7 @@
         const W = canvas.width / Math.min(window.devicePixelRatio || 1, 2);
         const H = canvas.height / Math.min(window.devicePixelRatio || 1, 2);
         const act = ACTIVITIES[next];
-        spawnPopup(W * 0.5, H * 0.55, `⚙️ 기어 변속! Lv.${act.lv} ${act.icon}`, act.color, 16);
+        spawnPopup(W * 0.5, H * 0.55, `⚙️ 단계 변경! Lv.${act.lv} ${act.icon}`, act.color, 16);
         updateHudUI();
         updateSlackButtonUI();
       }
@@ -1230,6 +1278,7 @@
         }
 
         const up = getUpgrades();
+        const diff = getDifficulty(game.startPresetUsed);
         const skin = getActiveSkin();
         const W = canvas.width / Math.min(window.devicePixelRatio || 1, 2);
         const H = canvas.height / Math.min(window.devicePixelRatio || 1, 2);
@@ -1237,7 +1286,7 @@
 
         if (game.startPresetUsed >= 4 && game.elapsed >= 25) unlockAchievement('beast_survive');
 
-        const newBossLv = Math.min(4, 1 + Math.floor(game.elapsed / 25));
+        const newBossLv = Math.min(4, diff.startBossLv + Math.floor(game.elapsed / 25));
         if (newBossLv > game.bossLevel) {
           game.bossLevel = newBossLv;
           SFX.bossAwaken();
@@ -1274,21 +1323,23 @@
           b.timer -= dt * aggroMult;
 
           if (b.state === 'patrol') {
-            const speed = 0.21 + difficulty * 0.17 + (game.bossLevel - 1) * 0.04;
+            const speed = (0.21 + difficulty * 0.17 + (game.bossLevel - 1) * 0.04) * diff.bossSpeedMult;
             b.x += b.dir * speed * dt;
             if (b.x > 0.82) { b.x = 0.82; b.dir = -1; }
             if (b.x < 0.18) { b.x = 0.18; b.dir = 1; }
 
             if (b.timer <= 0) {
-              if (Math.random() < 0.12 && game.elapsed > 10) {
+              if (Math.random() < diff.phoneChance && game.elapsed > 10) {
                 b.state = 'phone'; b.duration = 2.8; b.timer = 2.8;
                 b.speech = '📞 여보~ 알았어 파 사갈게~';
                 SFX.phone();
                 spawnPopup(W * b.x, H * 0.2, '📞 전화 찬스! 2배 루팡!', '#38bdf8', 15);
               } else {
-                const isQuick = game.bossLevel >= 2 && Math.random() < (0.18 + (game.bossLevel - 1) * 0.12);
+                const isQuick = Math.random() < (diff.quickChanceBase + (game.bossLevel - 1) * 0.08);
                 b.state = 'warn';
-                const baseWarn = isQuick ? Math.max(0.36, 0.52 - difficulty * 0.14) : Math.max(0.42, 0.82 - difficulty * 0.34);
+                const baseWarn = isQuick
+                  ? Math.max(diff.quickMin, diff.quickBase - difficulty * 0.12)
+                  : Math.max(diff.warnMin, diff.warnBase - difficulty * diff.warnDecay);
                 b.duration = baseWarn + up.warnExtraTime;
                 b.timer = b.duration;
                 b.didFake = false;
@@ -1299,28 +1350,28 @@
             }
           } else if (b.state === 'warn') {
             if (b.timer <= 0) {
-              b.state = 'scan'; b.duration = 0.95 + Math.random() * 0.85; b.timer = b.duration;
+              b.state = 'scan'; b.duration = (0.95 + Math.random() * 0.85) * (diff.startBossLv >= 3 ? 1.15 : 1.0); b.timer = b.duration;
               b.speech = isExposed() ? '🚨 야!! 지금 뭐하는 거야?!' : '흠... 열심히 하는군';
               SFX.scanStart();
             }
           } else if (b.state === 'scan') {
             if (b.timer <= 0) {
-              const fakeChance = game.elapsed > 12 ? (0.20 + (game.bossLevel - 1) * 0.13) : 0;
+              const fakeChance = game.elapsed >= diff.fakeStartSec ? Math.min(0.78, diff.fakeBaseChance + (game.bossLevel - 1) * 0.07) : 0;
               if (!b.didFake && Math.random() < fakeChance) {
                 b.state = 'fake_pause'; b.didFake = true;
-                b.duration = Math.max(0.32, 0.48 - difficulty * 0.12) + up.warnExtraTime * 0.4;
+                b.duration = Math.max(0.24, diff.fakeWarnBase - difficulty * 0.10) + up.warnExtraTime * 0.4;
                 b.timer = b.duration;
-                b.speech = up.hasFakeRadar ? '⚠️ 페이크 턴 감지!!' : '...';
+                b.speech = up.hasFakeRadar ? '⚠️ 속임수 뒤돌기 감지!!' : '...';
               } else {
                 b.state = 'patrol';
-                b.duration = Math.max(0.95, 2.25 - difficulty * 0.95) + Math.random() * 0.95;
+                b.duration = Math.max(diff.patrolMin, diff.patrolBase - difficulty * diff.patrolDecay) + Math.random() * diff.patrolRand;
                 b.timer = b.duration; b.speech = '';
               }
             }
           } else if (b.state === 'fake_pause') {
             if (b.timer <= 0) {
               b.state = 'warn';
-              b.duration = Math.max(0.35, 0.54 - difficulty * 0.16) + up.warnExtraTime;
+              b.duration = Math.max(diff.fakeWarnMin, diff.fakeWarnBase - difficulty * 0.12) + up.warnExtraTime;
               b.timer = b.duration; b.justDodgedThisCycle = false;
               b.speech = BOSS_FAKE_LINES[Math.floor(Math.random() * BOSS_FAKE_LINES.length)];
               SFX.warn();
@@ -1337,7 +1388,7 @@
         if (game.holding) {
           const phoneBonus = (b.state === 'phone') ? 2.0 : 1.0;
           const feverBonus = (game.feverTime > 0) ? 2.4 : 1.0;
-          game.score += act.rate * game.combo * up.incomeMult * phoneBonus * feverBonus * dt;
+          game.score += act.rate * game.combo * up.incomeMult * diff.incomeMult * phoneBonus * feverBonus * dt;
           game.mental = Math.min(100, game.mental + act.mentalGain * dt);
 
           if (game.activityIdx < ACTIVITIES.length - 1) {
@@ -1349,7 +1400,7 @@
               recordGearUnlock(game.activityIdx);
               const nextAct = ACTIVITIES[game.activityIdx];
               SFX.gearUp(game.activityIdx);
-              spawnPopup(W * 0.5, H * 0.56, `🔥 기어 UP! Lv.${nextAct.lv} ${nextAct.icon}`, nextAct.color, 16);
+              spawnPopup(W * 0.5, H * 0.56, `🔥 단계 UP! Lv.${nextAct.lv} ${nextAct.icon}`, nextAct.color, 16);
               spawnParticles(W * 0.5, H * 0.62, 16, [nextAct.color, '#fde047', '#ffffff'], 150);
               updateSlackButtonUI();
             }
@@ -1359,7 +1410,7 @@
 
           game.combo = Math.min(5.0, game.combo + dt * (0.06 + game.activityIdx * 0.02));
           game.maxCombo = Math.max(game.maxCombo, game.combo);
-          if (game.feverTime <= 0) game.fever = Math.min(100, game.fever + dt * (6.5 + game.activityIdx * 1.1) * phoneBonus);
+          if (game.feverTime <= 0) game.fever = Math.min(100, game.fever + dt * (6.5 + game.activityIdx * 1.1) * phoneBonus * diff.feverGainMult);
           if (game.score >= 1000000) unlockAchievement('million');
           if (game.combo >= 3.0) unlockAchievement('combo_3');
 
@@ -1369,7 +1420,7 @@
             spawnParticles(W * 0.5, H * 0.67, 2, ['#fbbf24', '#34d399', act.color], 95);
           }
         } else {
-          const drainRate = (11.5 + game.elapsed * 0.24 + (game.bossLevel - 1) * 2.5) * up.mentalDrainMult;
+          const drainRate = (11.5 + game.elapsed * 0.24 + (game.bossLevel - 1) * 2.5) * up.mentalDrainMult * diff.mentalDrainMult;
           if (game.feverTime <= 0) {
             game.mental = Math.max(0, game.mental - drainRate * dt);
             if (game.mental <= 0) {
@@ -1392,7 +1443,7 @@
         }
 
         if (isExposed() && b.state === 'scan' && game.feverTime <= 0 && game.caughtCooldown <= 0) {
-          const susRate = 225 * act.susMult * up.suspicionRateMult;
+          const susRate = 225 * act.susMult * up.suspicionRateMult * diff.susMult;
           game.suspicion += dt * susRate;
           game.shake = 6;
           b.speech = game.hidingTimer > 0 ? '🚨 어딜 감히 숨겨!!' : '🚨 야!! 김대리!!';
@@ -1952,7 +2003,7 @@
         }
         const cur = game.activityIdx, act = ACTIVITIES[cur], delay = getEffectiveHideDelay(cur);
         document.getElementById('gear-title').textContent = `Lv.${act.lv} ${act.icon} ${act.name}`;
-        document.getElementById('gear-risk-info').textContent = `어그로 x${act.aggro.toFixed(1)} · 숨김 ${delay.toFixed(2)}초`;
+        document.getElementById('gear-risk-info').textContent = `들킬위험 x${act.aggro.toFixed(1)} · 숨김시간 ${delay.toFixed(2)}초`;
         Array.from(strip.children).forEach((el, idx) => {
           if (idx === cur) {
             el.style.background = act.color; el.style.color = '#ffffff'; el.style.borderColor = act.color; el.style.transform = 'scale(1.06)';
@@ -2013,11 +2064,15 @@
       }
 
       function updatePresetUI() {
+        const cur = saveData.startPreset || 0;
+        const diff = getDifficulty(cur);
+        const descEl = document.getElementById('preset-desc');
+        if (descEl) descEl.textContent = diff.desc;
         document.querySelectorAll('.preset-btn').forEach(btn => {
-          const active = Number(btn.getAttribute('data-preset')) === (saveData.startPreset || 0);
+          const active = Number(btn.getAttribute('data-preset')) === cur;
           btn.className = active
-            ? 'preset-btn py-2 px-1.5 rounded-xl border-2 border-amber-400 bg-amber-400/20 text-white text-xs font-black cursor-pointer'
-            : 'preset-btn py-2 px-1.5 rounded-xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs font-bold cursor-pointer';
+            ? 'preset-btn py-2.5 px-2 rounded-2xl border-2 border-amber-400 bg-amber-400/20 text-white text-xs sm:text-sm font-black cursor-pointer'
+            : 'preset-btn py-2.5 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-bold cursor-pointer';
         });
       }
 
@@ -2226,12 +2281,12 @@
               <span class="text-xl">${unlocked ? act.icon : '🔒'}</span>
               <div class="min-w-0">
                 <div class="text-xs font-black truncate">Lv.${act.lv} ${unlocked ? act.name : '??? (플레이 중 도달 시 해금)'}</div>
-                <div class="text-xs text-[var(--muted-foreground)] truncate">${unlocked ? act.desc : '연속 딴짓 또는 칼위장으로 기어를 올리세요'}</div>
+                <div class="text-xs text-[var(--muted-foreground)] truncate">${unlocked ? act.desc : '연속 딴짓 또는 아슬세이프로 단계를 올리세요'}</div>
               </div>
             </div>
             <div class="text-right shrink-0">
               <div class="text-xs font-extrabold tabular-nums ${unlocked ? 'text-amber-500' : 'text-[var(--muted-foreground)]'}">${formatWon(act.rate)}/초</div>
-              <div class="text-xs text-[var(--muted-foreground)] tabular-nums">어그로 x${act.aggro} · ${act.hideDelay.toFixed(2)}s</div>
+              <div class="text-xs text-[var(--muted-foreground)] tabular-nums">들킬위험 x${act.aggro} · 숨김 ${act.hideDelay.toFixed(2)}s</div>
             </div>
           `;
           dex.appendChild(row);
@@ -2437,10 +2492,10 @@
 ━━━━━━━━━━━━━━
 🏅 등급: ${grade} (${getTitleByScore(saveData.bestScore)})
 💸 루팡 금액: ${formatWon(game.score)}
-⚙️ 최고 기어: Lv.${game.maxGearReached + 1} · ⚡칼위장 ${game.justDodges}회
+⚙️ 최고 단계: Lv.${game.maxGearReached + 1} (${getDifficulty(game.startPresetUsed).badge}) · ⚡아슬세이프 ${game.justDodges}회
 📌 사유: ${reason}
 ━━━━━━━━━━━━━━
-보스 빨간 넥타이 피해 나보다 많이 루팡 가능?`;
+부장님 눈 피해 나보다 많이 루팡 가능?`;
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).then(() => showToast('📋', '성적표 복사 완료!', '카톡이나 SNS에 붙여넣어 자랑하세요!')).catch(() => {});
         }

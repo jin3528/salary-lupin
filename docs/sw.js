@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salary-lupin-v5';
+const CACHE_NAME = 'salary-lupin-v6';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (event) => {
