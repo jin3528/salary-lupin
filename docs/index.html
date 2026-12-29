@@ -68,7 +68,7 @@
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] min-h-screen antialiased">
-  <div id="app" class="max-w-md mx-auto min-h-screen flex flex-col px-3.5 py-3 gap-2.5" style="min-height: 100dvh;">
+  <div id="app" class="max-w-md mx-auto min-h-screen flex flex-col px-3.5 py-2.5 gap-2" style="min-height: 100dvh;">
     <!-- Top Header -->
     <header class="flex items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-2.5">
       <div class="flex items-center gap-2.5 min-w-0">
@@ -82,7 +82,7 @@
         </div>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
-        <div class="bg-[var(--secondary)] text-[var(--secondary-foreground)] rounded-xl px-3 py-1.5 text-right">
+        <div class="bg-[var(--secondary)] text-[var(--secondary-foreground)] rounded-xl px-2.5 py-1.5 text-right">
           <div class="text-sm font-extrabold tabular-nums" id="header-bank">₩0</div>
         </div>
         <button id="btn-sound" type="button" title="사운드 켜기/끄기"
@@ -131,7 +131,7 @@
     </div>
 
     <!-- TAB 1: PLAY -->
-    <main id="tab-play" class="flex-1 flex flex-col gap-2.5">
+    <main id="tab-play" class="flex-1 flex flex-col gap-2 min-h-0">
       <!-- Live Run HUD -->
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl px-3.5 py-2.5 flex flex-col gap-2">
         <div class="flex items-center justify-between text-sm gap-2">
@@ -186,43 +186,43 @@
       </div>
 
       <!-- Canvas Stage -->
-      <div id="canvas-stage" class="relative flex-1 flex flex-col min-h-[280px] bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden game-canvas-wrap shadow-sm">
-        <canvas id="gameCanvas" class="block w-full flex-1"></canvas>
+      <div id="canvas-stage" class="relative flex-1 min-h-[345px] bg-[var(--card)] border border-[var(--border)] rounded-2xl overflow-hidden game-canvas-wrap shadow-sm">
+        <canvas id="gameCanvas" class="absolute inset-0 block w-full h-full"></canvas>
 
         <!-- Start Overlay -->
-        <div id="overlay-start" class="absolute inset-0 flex flex-col items-center justify-evenly p-5 text-center overflow-y-auto" style="background:rgba(15,23,42,0.86); backdrop-filter:blur(4px);">
-          <div class="bg-amber-400 text-slate-950 font-black text-xs sm:text-sm px-3.5 py-1.5 rounded-full tracking-wide">
+        <div id="overlay-start" class="absolute inset-0 flex flex-col items-center justify-center gap-3 px-4 py-4 text-center overflow-y-auto" style="background:rgba(15,23,42,0.86); backdrop-filter:blur(4px);">
+          <div class="bg-amber-400 text-slate-950 font-black text-xs px-3 py-1 rounded-full tracking-wide">
             ⚡ PLAY STORE EDITION · B급 월급루팡 ⚡
           </div>
-          <h2 class="text-3xl font-black text-white tracking-tight leading-snug">
+          <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight leading-snug">
             부장님 <span class="text-emerald-300">뒷통수</span>만 노려라!<br/><span class="text-amber-300">탐욕 기어 7단계</span>
           </h2>
-          <p class="text-sm text-slate-200 max-w-xs leading-relaxed">
-            • <b class="text-amber-300">오래 누를수록 1→7단계 진화!</b> 수익↑ 어그로↑ 숨김딜레이↑<br/>
+          <p class="text-xs sm:text-sm text-slate-200 max-w-xs leading-relaxed">
+            • <b class="text-amber-300">오래 누를수록 1→7단계!</b> 수익·어그로·딜레이↑<br/>
             • 엑셀만 보고 존버하면 <b class="text-sky-300">🧠멘탈 방전(현타 기절)</b>!<br/>
             • <b class="text-rose-300">빨간 넥타이(정면)</b>가 보이기 전에 위장하세요!
           </p>
 
-          <div class="w-full max-w-xs">
-            <div class="text-sm font-bold text-slate-200 mb-2">출근 시작 기어 선택</div>
+          <div class="w-full max-w-xs mt-1">
+            <div class="text-xs sm:text-sm font-bold text-slate-200 mb-2">출근 시작 기어 선택</div>
             <div class="grid grid-cols-3 gap-2">
-              <button type="button" data-preset="0" class="preset-btn py-3 px-2 rounded-2xl border-2 border-amber-400 bg-amber-400/20 text-white text-sm font-black cursor-pointer">
+              <button type="button" data-preset="0" class="preset-btn py-2.5 px-2 rounded-2xl border-2 border-amber-400 bg-amber-400/20 text-white text-xs sm:text-sm font-black cursor-pointer">
                 🟢 Lv.1<br/><span class="text-xs font-semibold text-slate-200">안전 시작</span>
               </button>
-              <button type="button" data-preset="2" class="preset-btn py-3 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-sm font-bold cursor-pointer">
+              <button type="button" data-preset="2" class="preset-btn py-2.5 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-bold cursor-pointer">
                 🟠 Lv.3<br/><span class="text-xs font-semibold text-slate-300">코인 시작</span>
               </button>
-              <button type="button" data-preset="4" class="preset-btn py-3 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-sm font-bold cursor-pointer">
+              <button type="button" data-preset="4" class="preset-btn py-2.5 px-2 rounded-2xl border border-slate-600 bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-bold cursor-pointer">
                 🔴 Lv.5<br/><span class="text-xs font-semibold text-slate-300">야수 시작</span>
               </button>
             </div>
           </div>
 
           <button id="btn-start" type="button"
-            class="w-full max-w-xs py-4 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-lg comic-shadow comic-shadow-active animate-pop cursor-pointer transition">
+            class="w-full max-w-xs mt-1 py-3.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-base sm:text-lg comic-shadow comic-shadow-active animate-pop cursor-pointer transition">
             🏢 출근 도장 찍기 (PLAY)
           </button>
-          <p class="text-xs sm:text-sm text-slate-300">PC: 스페이스바 홀드 (←/→ 변속) · 모바일: 한 손 홀드</p>
+          <p class="text-xs text-slate-300 mt-0.5">PC: 스페이스바 홀드 (←/→ 변속) · 모바일: 한 손 홀드</p>
         </div>
 
         <!-- Revive Prompt Overlay (Rewarded Ad #1: High Conversion!) -->
@@ -1976,6 +1976,13 @@
         // Banner bar visibility (hide if Ad-Free or running native AdMob bottom banner)
         const bannerBar = document.getElementById('ad-banner-bar');
         bannerBar.classList.toggle('hidden', isAdFree() || Mon.isNative());
+        // Reserve safe bottom space for native AdMob ADAPTIVE_BANNER so it never overlaps buttons
+        const appEl = document.getElementById('app');
+        if (appEl) {
+          appEl.style.paddingBottom = (Mon.isNative() && !isAdFree())
+            ? 'calc(64px + env(safe-area-inset-bottom, 0px))'
+            : '';
+        }
       }
 
       function updateHudUI() {
