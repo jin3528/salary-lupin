@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: 앱·웹 사본이 원본과 같은지 확인
-        run: for f in index.html manifest.json sw.js icon.svg; do cmp "$f" "www/$f"; cmp "$f" "docs/$f"; done
+        run: for f in index.html manifest.json sw.js icon.svg; do cmp "$f" "www/$f"; cmp "$f" "docs/$f"; done; for f in monetization-config.js monetization.js; do cmp "www/$f" "docs/$f"; done
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - uses: actions/setup-java@v4

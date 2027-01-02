@@ -13,7 +13,7 @@
 
 # 작업 흐름 (클라우드와 PC 공통)
 
-- 시작할 때 `docs/작업-현황.md`를 읽고, 상태가 바뀌면 같은 PR에서 고친다. PC의 메모리에만 적지 않는다.
+- 시작할 때 `work-notes/작업-현황.md`를 읽고, 상태가 바뀌면 같은 PR에서 고친다. PC의 메모리에만 적지 않는다.
 - 최신 `origin/main`에서 새 브랜치를 만들고, 끝나면 PR로 `main`에 합친다. `main`에 직접 커밋하지 않는다.
 - 자기 브랜치의 커밋·push·PR 만들기는 묻지 않고 한다.
 - `main` 병합, 서버 배포, 앱 업데이트, 스토어 제출은 매번 사용자 확인을 받는다.
@@ -23,14 +23,14 @@
 - 스킬과 플러그인은 각자 관리하고 맞추지 않는다. 클로드 코드는 `.claude/`, 안티그래비티는 `.agents/`를 쓴다. 서로 다른 눈으로 검수하기 위해서다.
 - 브랜치 이름으로 누구 작업인지 구분한다. 클로드 코드는 `claude/<할 일>`, 안티그래비티는 `agy/<할 일>`이다. 상대 도구의 브랜치에는 커밋하거나 push하지 않는다.
 - PC에서는 같은 폴더를 함께 쓰지 않는다. 안티그래비티 폴더는 이름 끝에 `-agy`를 붙인다.
-- 시작하기 전에 `git fetch --prune` 뒤 `git branch -r --no-merged origin/main`과 열린 PR 목록(`docs/두-도구로-작업하기.md`의 첫 명령)으로 상대 도구가 하는 일을 보고, `git diff --name-only origin/main...origin/<상대 브랜치>`로 같은 파일을 고치는지 확인한다. 겹치면 멈추고 사용자에게 묻는다.
-- 검수는 `docs/두-도구로-작업하기.md`의 순서를 따른다. 의견은 PR 댓글로, 고친 코드는 자기 브랜치로 낸다.
+- 시작하기 전에 `git fetch --prune` 뒤 `git branch -r --no-merged origin/main`과 열린 PR 목록(`work-notes/두-도구로-작업하기.md`의 첫 명령)으로 상대 도구가 하는 일을 보고, `git diff --name-only origin/main...origin/<상대 브랜치>`로 같은 파일을 고치는지 확인한다. 겹치면 멈추고 사용자에게 묻는다.
+- 검수는 `work-notes/두-도구로-작업하기.md`의 순서를 따른다. 의견은 PR 댓글로, 고친 코드는 자기 브랜치로 낸다.
 
 # 구성과 시험
 
 - 화면과 게임은 `index.html` 하나다. `index.html`, `manifest.json`, `sw.js`, `icon.svg`를 고치면 `www/`와 `docs/`에 똑같이 복사한다. `www/`는 앱, `docs/`는 웹 데모(GitHub Pages)에 쓰인다.
 - `docs/privacy-policy.html`, `docs/app-ads.txt`는 스토어와 광고가 쓰는 주소다. 지우거나 옮기지 않는다.
-- `docs/`에 넣은 파일은 웹에 그대로 공개된다.
+- `docs/`에 넣은 파일은 웹에 그대로 공개된다. 그래서 작업 문서는 `work-notes/`에 둔다.
 - 준비: `npm ci`. 앱 만들기: `npm run sync` 뒤 `npm run android:debug`(자바 21 필요). GitHub에서는 `시험`이 사본이 같은지 보고 시험용 APK를 만든다.
 - 스토어용 AAB는 서명 키가 있는 PC에서만 만든다. 서명 키는 저장소나 GitHub에 올리지 않는다.
 - 스토어 등록 절차는 `PLAY_STORE_GUIDE.md`에 있다.
