@@ -1,0 +1,25 @@
+{
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ponytail@ponytail": true
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ \"$CLAUDE_CODE_REMOTE\" = true ] && [ ! -d node_modules ]; then npm ci --no-audit --no-fund >/dev/null 2>&1 || echo '준비 실패: npm ci --no-audit --no-fund 를 직접 실행해 오류를 확인할 것'; fi"
+          }
+        ]
+      }
+    ]
+  }
+}
