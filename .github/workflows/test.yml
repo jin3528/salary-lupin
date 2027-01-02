@@ -1,0 +1,28 @@
+name: 시험
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: 앱·웹 사본이 원본과 같은지 확인
+        run: for f in index.html manifest.json sw.js icon.svg; do cmp "$f" "www/$f"; cmp "$f" "docs/$f"; done; for f in monetization-config.js monetization.js; do cmp "www/$f" "docs/$f"; done
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - run: npm ci
+      - run: npx cap sync android
+      - run: bash ./gradlew assembleDebug --no-daemon
+        working-directory: android
+      - uses: actions/upload-artifact@v4
+        with: { name: salary-lupin-debug-apk, path: android/app/build/outputs/apk/debug/app-debug.apk, retention-days: 14, if-no-files-found: error }
